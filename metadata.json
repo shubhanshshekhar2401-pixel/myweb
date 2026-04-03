@@ -1,0 +1,5 @@
+{
+  "name": "EcoBoard",
+  "description": "A carbon emission tracking dashboard featuring verified case studies and real-time carbon productivity analytics.",
+  "requestFramePermissions": []
+}
